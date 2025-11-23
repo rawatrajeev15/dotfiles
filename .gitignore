@@ -1,0 +1,51 @@
+# Local secrets and machine-specific settings
+.zshrc.local
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Vim
+*.swp
+*.swo
+*~
+
+# SSH keys (just in case)
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Kubernetes
+kubeconfig
+*.kubeconfig
+
+# Cloud provider credentials
+.aws/
+.gcp/
+credentials.json
+
+# Environment files
+.env
+.env.local
+.env.*.local
